@@ -1,0 +1,74 @@
+<DOCTYPE! html>
+<html>
+<head>
+	<title>Gallery</title>
+	<link rel="stylesheet" href="styles.css">
+
+	<style>
+
+	.content {position: relative;}
+
+	.image-grid {
+   		display: flex;
+    		flex-wrap: wrap;
+    		justify-content: center;
+    		gap: 15px;
+    		padding: 20px;
+    		position: relative;
+    		z-index: 1;
+		}
+
+	.image-grid img {
+    		width: 30%;
+    		height: 600px;
+    		object-fit: cover;
+		border-radius:50px;
+		}
+
+
+
+
+	
+	</style>
+</head>
+
+<body>
+	<header id="header">
+	<h2>
+	Daisy's Pet Retreat<br>
+	<br>Gallery
+	</h2>
+</header>
+
+<nav id="nav">
+	<a href="index.htm">Home Page</a> <span id="sep"> <span> | </span>
+	<a href="rooms.htm">Rooms</a><span> | </span>
+	<a href="reviews.htm">Reviews</a><span> | </span>
+	<a href="about.htm">About</a><span> | </span>
+	<a href="gallery.htm">Gallery</a><span> | </span>
+	<a href="FAQ.htm">FAQ</a>
+</nav>
+	
+	<main>
+	
+		<div class="image-grid">
+    	<img src="images/dog1.jpg" alt="Image 1">
+   	<img src="images/dog2.jpg" alt="Image 2">
+    	<img src="images/dog3.jpg" alt="Image 3">
+    	<img src="images/cat1.jpg" alt="Image 4">
+    	<img src="images/cat2.jpg" alt="Image 5">
+    	<img src="images/dog4.jpg" alt="Image 6">
+		</div>	
+
+
+	</main>
+
+	<footer id="footer">
+		<p>Email - daisyspetretreat@gmail.com</p>
+		<p>Phone - (517) 983 - 0879</p>
+		<p>2955 Brookfield Rd., Charlotte, MI 48813</p>
+	</footer>
+
+</body>
+
+</html>
